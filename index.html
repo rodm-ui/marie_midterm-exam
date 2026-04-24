@@ -1,0 +1,238 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Exam - Rodrigo Marie</title>
+    <!-- Neocities Link: https://yourusername.neocities.org -->
+    <!-- GitHub Link: https://username.github.io/midterm-exam -->
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <style>
+        /* TAG SELECTOR */
+        body {
+            background-color: #fff0f6;
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 5px;
+            line-height: 1.4;
+            color: #5a3d5c;
+        }
+        header, nav, section, article, aside, footer {
+            padding: 12px;
+            margin: 8px;
+            border-radius: 15px;
+            box-shadow: 0 2px 6px rgba(255, 182, 193, 0.3);
+        }
+        h1, h2, h3 {
+            font-family: 'Pacifico', cursive;
+            color: #d63384;
+            margin: 5px 0;
+        }
+        p { margin: 6px 0; }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 12px;
+            font-size: 0.9em;
+        }
+        nav a:hover {
+            background-color: #ffb3c6;
+            color: #5a3d5c;
+        }
+        button, input {
+            padding: 6px 10px;
+            margin: 4px 0;
+            border: 2px solid #ffb3c6;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9em;
+        }
+        button {
+            background-color: #e0aaff;
+            color: #5a3d5c;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        button:hover {
+            background-color: #c77dff;
+            color: white;
+        }
+        input {
+            background-color: #ffe5ec;
+        }
+        ul { margin: 5px 0; padding-left: 20px; }
+
+        /* CLASS SELECTOR */
+        .highlight {
+            background-color: #ffd6e7;
+            padding: 2px 6px;
+            border-radius: 8px;
+            border: 1px dashed #ff85a2;
+        }
+        .page-section { display: none; }
+        .active { display: block; }
+        .emoji { font-size: 1.1em; }
+        .js-box {
+            background-color: #ffe5ec;
+            padding: 8px;
+            border-radius: 10px;
+            margin-top: 8px;
+            border: 1px solid #ffb3c6;
+        }
+
+        /* ID SELECTOR */
+        #main-header {
+            background: linear-gradient(135deg, #ff85a2, #c77dff);
+            color: white;
+            text-align: center;
+            border: 2px solid #ffd6e7;
+        }
+        #navigation {
+            background-color: #e0aaff;
+            text-align: center;
+            padding: 8px;
+            }
+        #content-section {
+            background-color: #ffe5ec;
+            display: flex;
+            gap: 10px;
+        }
+        #main-article {
+            flex: 3;
+            background-color: #ffffff;
+            border: 2px solid #ffb3c6;
+        }
+        #sidebar {
+            flex: 1;
+            background-color: #f8d7e8;
+            border: 2px solid #e0aaff;
+        }
+        #main-footer {
+            background: linear-gradient(135deg, #c77dff, #ff85a2);
+            color: white;
+            text-align: center;
+            font-size: 0.8em;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header">
+        <h1><span class="emoji">🌸</span> My Midterm Webpage <span class="emoji">🌸</span></h1>
+        <p class="highlight">Web Development Midterm Exam ✨</p>
+    </header>
+
+    <nav id="navigation">
+        <a href="#home" onclick="showSection('home')">🏠 Home</a>
+        <a href="#about" onclick="showSection('about')">💖 About</a>
+        <a href="#contact" onclick="showSection('contact')">📧 Contact</a>
+    </nav>
+    <section id="content-section">
+        <article id="main-article">
+            
+            <!-- HOME SECTION + PART II JAVASCRIPT -->
+            <div id="home" class="page-section active">
+                <h2>Welcome! <span class="emoji">🎀</span></h2>
+                <p>Hii! Welcome to my midterm exam webpage!</p>
+                
+                <div class="js-box">
+                    <h3>Part II: JavaScript <span class="emoji">✨</span></h3>
+                    
+                    <!-- A. Variables and Output – 10pts -->
+                    <p id="studentInfo"></p>
+                    
+                    <!-- B. Button Function – 10pts -->
+                    <button id="alertBtn">Click Me! 💕</button>
+                    
+                    <!-- C. User Input – 10pts -->
+                    <br>
+                    <label for="userInput">Type something: </label>
+                    <input type="text" id="userInput" placeholder="Your message...">
+                    <p>You typed: <span id="displayInput" class="highlight">Nothing yet</span></p>
+                    
+                    <!-- D. Event Handling – 10pts -->
+                    <button id="changeBtn">Change This Text 🎨</button>
+                    <p id="dynamicContent">Click the button to change me!</p>
+                </div>
+            </div>
+
+            <!-- ABOUT SECTION -->
+            <div id="about" class="page-section">
+                <h2>About Me <span class="emoji">🌷</span></h2>
+                <p><strong>Name:</strong> Marie Rodrigo</p> <!-- CHANGE TO YOUR NAME -->
+                <p><strong>Course:</strong> BS Information Technology</p> <!-- CHANGE TO YOUR COURSE -->
+                <p><strong>Year:</strong> 2nd Year | <strong>School:</strong> Your University</p>
+                <p><strong>Hobbies:</strong> Coding, Design, Coffee <span class="emoji">☕</span></p>
+            </div>
+
+            <!-- CONTACT SECTION -->
+            <div id="contact" class="page-section">
+                <h2>Let's Connect! <span class="emoji">💌</span></h2>
+                <p><strong>Email:</strong> ms.raerodrigo@gmail.com</p> <!-- CHANGE TO YOUR EMAIL -->
+                <p><strong>Phone:</strong> 09272423969</p>
+                <p><strong>Address:</strong> Hinunangan, Southern Leyte</p>
+                <p>For academic purposes only! <span class="emoji">🌈</span></p>
+            </div>
+
+        </article>
+
+        <aside id="sidebar">
+            <h3>Notes <span class="emoji">📝</span></h3>
+            <p>Sidebar stays visible!</p>
+            <p class="highlight">Quick Links</p>
+            <ul>
+                <li>HTML5 <span class="emoji">🌸</span></li>
+                <li>CSS <span class="emoji">🎨</span></li>
+                <li>JS <span class="emoji">✨</span></li>
+            </ul>
+        </aside>
+    </section>
+    <footer id="main-footer">
+        <p>&copy; 2026 Rodrigo Marie | Midterm | Made with <span class="emoji">💖</span></p> <!-- CHANGE TO YOUR NAME -->
+    </footer>
+
+    <script>
+        // PART II JAVASCRIPT - 40 POINTS TOTAL
+
+        // A. Variables and Output – Display name and course - 10pts
+        let studentName = "Marie Rodrigo"; // CHANGE TO YOUR NAME
+        let studentCourse = "BS Information Technology"; // CHANGE TO YOUR COURSE
+        document.getElementById("studentInfo").innerHTML = 
+            "<strong>Name:</strong> " + studentName + " | <strong>Course:</strong> " + studentCourse;
+
+        // B. Button Function – Show alert on click - 10pts
+        function showAlert() {
+            alert("Hi " + studentName + "! 💖 You clicked the button!");
+        }
+        document.getElementById("alertBtn").addEventListener("click", showAlert);
+
+        // C. User Input – Display input dynamically - 10pts
+        const inputField = document.getElementById("userInput");
+        const displaySpan = document.getElementById("displayInput");
+        
+        inputField.addEventListener("input", function() {
+            displaySpan.textContent = inputField.value;
+        });
+
+        // D. Event Handling – Change content dynamically - 10pts
+        document.getElementById("changeBtn").addEventListener("click", function() {
+            document.getElementById("dynamicContent").innerHTML = 
+                "Text changed at: " + new Date().toLocaleTimeString() + " <span class='emoji'>🎉</span>";
+        });
+
+        // Nav function for Home/About/Contact
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
